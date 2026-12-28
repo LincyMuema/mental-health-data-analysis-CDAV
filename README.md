@@ -17,19 +17,6 @@ Data analysis and visualization capstone project, 2025, by **Lincy Muema**.
 | Do work hours differ between people with and without a condition? | Welch's t-test | t = 1.18, p = 0.239 | Not significant at 0.05 |
 | Do the four factors together predict mental health condition? | Multiple linear regression | F = 1.13, p = 0.340 | Model not significant |
 
-## Selected charts
-
-**Mental health condition by gender.** Women had the highest number of reported conditions (144), but the share was similar across groups, at roughly 50-53%.
-
-![Mental health condition by gender](images/gender_vs_mental_health.png)
-
-**Work hours by mental health condition.** The two groups have nearly the same median and spread.
-
-![Work hours by mental health condition](images/work_hours_violin.png)
-
-**Spearman correlation between variables**
-
-![Correlation heatmap](images/correlation_heatmap.png)
 
 ## Dataset
 
